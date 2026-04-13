@@ -1,4 +1,3 @@
-// SchoolBus extends Bus (grandchild of Vehicle)
 public class SchoolBus extends Bus {
 
     private String schoolName;

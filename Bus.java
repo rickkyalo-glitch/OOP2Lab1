@@ -1,4 +1,3 @@
-// Bus extends Vehicle
 public class Bus extends Vehicle {
 
     private int passengerCapacity;
@@ -8,7 +7,6 @@ public class Bus extends Vehicle {
         this.passengerCapacity = passengerCapacity;
     }
 
-    // Overriding abstract methods from Vehicle
     @Override
     public void accelerate() {
         speed += 10;

@@ -1,14 +1,12 @@
-// Motorcycle extends Vehicle (inherits from Vehicle)
 public class Motorcycle extends Vehicle {
 
     private boolean hasSidecar;
 
     public Motorcycle(String brand, String color, int year, boolean hasSidecar) {
-        super(brand, color, year); // Call Vehicle constructor
+        super(brand, color, year);
         this.hasSidecar = hasSidecar;
     }
 
-    // Overriding abstract methods from Vehicle
     @Override
     public void accelerate() {
         speed += 20;

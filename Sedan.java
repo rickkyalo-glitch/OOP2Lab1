@@ -1,5 +1,3 @@
-// Sedan extends Vehicle AND implements Automobile
-// This means it must override Vehicle's abstract methods AND implement Automobile's methods
 public class Sedan extends Vehicle implements Automobile {
 
     private String fuelType;
@@ -11,15 +9,12 @@ public class Sedan extends Vehicle implements Automobile {
         this.acOn = false;
     }
 
-    // --- Overriding Vehicle abstract methods ---
-
     @Override
     public void accelerate() {
         speed += 15;
         System.out.println("Sedan accelerates smoothly. Speed: " + speed + " km/h");
     }
 
-    // METHOD OVERLOADING - same method name, different parameters
     public void accelerate(int amount) {
         speed += amount;
         System.out.println("Sedan accelerates by " + amount + " km/h. Speed: " + speed + " km/h");
@@ -40,8 +35,6 @@ public class Sedan extends Vehicle implements Automobile {
     public void gas() {
         System.out.println("Sedan uses " + fuelType + " fuel.");
     }
-
-    // --- Implementing Automobile interface methods ---
 
     @Override
     public void openTrunk() {

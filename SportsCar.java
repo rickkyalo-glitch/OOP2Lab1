@@ -1,4 +1,3 @@
-// SportsCar also extends Vehicle AND implements Automobile
 public class SportsCar extends Vehicle implements Automobile {
 
     private int turboBoost;
@@ -10,7 +9,6 @@ public class SportsCar extends Vehicle implements Automobile {
         this.fuelType = fuelType;
     }
 
-    // Overriding Vehicle abstract methods
     @Override
     public void accelerate() {
         speed += 50;
@@ -28,10 +26,9 @@ public class SportsCar extends Vehicle implements Automobile {
         System.out.println("Sports car uses premium " + fuelType + " fuel.");
     }
 
-    // Implementing Automobile interface methods
     @Override
     public void openTrunk() {
-        System.out.println("Sports car boot (small trunk) is open.");
+        System.out.println("Sports car boot is open.");
     }
 
     @Override

@@ -1,4 +1,3 @@
-// LuxuryBus extends Bus (grandchild of Vehicle)
 public class LuxuryBus extends Bus {
 
     private boolean hasWifi;
